@@ -1,0 +1,17 @@
+{
+  "name": "splash-page",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A comic-book 3D platformer for the browser: a tutorial and one level, under 50 KB, no dependencies, no network.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "serve": "node bin/serve.js",
+    "build": "node bin/build.js",
+    "bench": "node bin/bench.js"
+  }
+}
